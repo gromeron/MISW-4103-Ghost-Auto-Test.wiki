@@ -1,5 +1,3 @@
-# Listado de funcionalidades
-
 | Funcionalidad | Descripción |
 |---|---|
 | Iniciar sesión | Permitir que un usuario inicie sesión con sus datos personales
