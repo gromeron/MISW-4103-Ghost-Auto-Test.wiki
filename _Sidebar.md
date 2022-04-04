@@ -24,3 +24,9 @@
 ### Funcionalidades
 
 * [Listado de funcionalidades](Listado-de-funcionalidades)
+
+---
+
+### Pruebas
+
+* [Inventario de pruebas](Inventario-de-pruebas)
