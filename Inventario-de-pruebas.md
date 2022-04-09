@@ -1,3 +1,3 @@
-El inventario de pruebas se encuentra documentado en el documento de excel que puede ser descargado del siguiente enlace:
+El inventario de pruebas se encuentra registrado en el documento de excel que puede ser descargado del siguiente enlace:
 
-[inventario-pruebas-exploratorias.xlsx](https://github.com/gromeron/MISW-4103-Ghost-Auto-Test/files/8406937/inventario-pruebas-exploratorias.xlsx)
+### [Enlace al archivo de excel con el inventario de pruebas exploratorias](https://uniandes-my.sharepoint.com/:x:/g/personal/g_romeron2_uniandes_edu_co/Eba3H0l2xl1PgFg5Jf5zM5QBl-4f4lJbWhKYA3gPfyNuog?e=tMUo4q)
