@@ -28,42 +28,42 @@ https://github.com/gromeron/MISW-4103-Ghost-Auto-Test/issues/29
 
 https://github.com/gromeron/MISW-4103-Ghost-Auto-Test/issues/28 
 
-**1.7. Modelo de Datos:**
+7. **Modelo de Datos:**
 
 https://github.com/gromeron/MISW-4103-Ghost-Auto-Test/wiki/Modelo-de-dominio 
 
-**1.8. Modelo de GUI:**
+8. **Modelo de GUI:**
 
 https://github.com/gromeron/MISW-4103-Ghost-Auto-Test/wiki/Modelo-GUI 
 
 ## 2. Contexto de la estrategia de pruebas 
 
-2. Objetivos: 
+1. Objetivos: 
 
-    2.1. Validar el correcto funcionamiento de la aplicación bajo diferentes condiciones, secuencias de 	pasos y entornos de ejecución. 
+    1. Validar el correcto funcionamiento de la aplicación bajo diferentes condiciones, secuencias de 	pasos y entornos de ejecución. 
 
-2.1.2  	Verificar la respuesta del sistema ante acciones no deseadas del usuario 
+    2. Verificar la respuesta del sistema ante acciones no deseadas del usuario 
 
-2.1.3	Verificar los mecanismos para prevenir errores 
+    3. Verificar los mecanismos para prevenir errores 
 
-2.1.4	Verificar el cubrimiento de pruebas de la aplicación 
+    4. Verificar el cubrimiento de pruebas de la aplicación 
 
-2.1.5	Verificar el cumplimiento de las especificaciones del software 
+    5. Verificar el cumplimiento de las especificaciones del software 
 
-2.1.6	Detectar fallas funcionales del sistema 
+    6. Detectar fallas funcionales del sistema 
 
-2.1.7	Detectar defectos de rendimiento del sistema 
+    7. Detectar defectos de rendimiento del sistema 
 
-2.1.8	Probar el funcionamiento en diferentes tipos de navegador 
+    8. Probar el funcionamiento en diferentes tipos de navegador 
 
-2.1.9.	Encontrar la mayor cantidad posible de bugs 
+    9. Encontrar la mayor cantidad posible de bugs 
 
 
-## 2.2. Duración de la iteración de pruebas: 
+## 2. Duración de la iteración de pruebas: 
 
 La presente estrategia de pruebas se realizará en 3 iteraciones con una duración total de 5 semanas, en las cuales se distribuirá el trabajo de la siguiente manera: 
 
-**Primera Iteración:** 
+**Primera Iteración:**
 
 Tendrá una duración de 1 semana y se realizarán pruebas exploratorias manuales, en las cuales se documentará el funcionamiento de cada una de las funcionalidades listadas en el presente documento y los escenarios bajo los cuales se presenten fallas. 
 
@@ -75,17 +75,17 @@ Tendrá una duración de 2 semanas y contemplará la creación y ejecución de u
 
 Tendrá una duración de 2 semanas y contemplará la creación y ejecución de un repertorio de pruebas exploratorias automatizadas haciendo uso de herramientas como Cypress y Puppeteer, pero ahora en ambiente de operación real (producción) con condiciones fluctuantes de conexión a internet, velocidad, recursos de máquina y número de peticiones por segundo. Como resultado se espera obtener un consolidado de escenarios de prueba no considerados inicialmente y que generan errores, así como condiciones ambientales que favorecen la ocurrencia de fallas.  También se espera obtener unas métricas de desempeño del sistema en ambiente de producción. 
 
-## 2.3. Presupuesto de pruebas: 
+## 3. Presupuesto de pruebas: 
 
-2.3.1. Recursos Humanos 
+1. Recursos Humanos 
 
-Para la ejecución de esta estrategia de pruebas se contará con la participación de 3 ingenieros de 	pruebas automatizadas junior con experiencia de un año, cada uno de quienes dedicará en total 50 	horas a esta tarea, distribuidas en 10 horas semanales para cada uno de ellos.  
+    Para la ejecución de esta estrategia de pruebas se contará con la participación de 3 ingenieros de 	pruebas automatizadas junior con experiencia de un año, cada uno de quienes dedicará en total 50 	horas a esta tarea, distribuidas en 10 horas semanales para cada uno de ellos.  
 
-2.3.2. Recursos Computacionales 
+2. Recursos Computacionales 
 
-Para la ejecución de esta estrategia se contará con los siguientes recursos computacionales: 
+    Para la ejecución de esta estrategia se contará con los siguientes recursos computacionales: 
 
-Todas las máquinas contarán con el siguiente software: Node 12.22.1, Cypress, Ghost 3.41.1
+    Todas las máquinas contarán con el siguiente software: Node 12.22.1, Cypress, Ghost 3.41.1
 
 Tipo de recurso | Cantidad | Horas dedicadas | Características
 --- | :---: | --- | ---
@@ -100,7 +100,7 @@ Ingeniero automatizador junior | 3 | 25 USD | 50 | 3750 USD
 Servicio AWS | 2 | 0,3 USD | 100 | 60 USD 
 
 
-## 2.4. TNT (Técnicas, Niveles y Tipos) de pruebas: 
+## 4. TNT (Técnicas, Niveles y Tipos) de pruebas: 
 
 De acuerdo con los objetivos esta estrategia y con el enfoque que se le quiere dar, las técnicas, 	niveles y tipos de pruebas a implementar serán los siguientes: 
 
@@ -117,7 +117,7 @@ Exploración GUI | Sistema | Extremo a extremo | 2.1.8
 Monkey test | Sistema | Caja negra | 2.1.9
 
 
-## 2.5. Distribución de Esfuerzo 
+## 5. Distribución de Esfuerzo 
 
 La distribución de esfuerzo a utilizar es la siguiente: 
 
