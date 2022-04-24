@@ -87,17 +87,17 @@ Tendrá una duración de 2 semanas y contemplará la creación y ejecución de u
 
     Todas las máquinas contarán con el siguiente software: Node 12.22.1, Cypress, Ghost 3.41.1
 
-Tipo de recurso | Cantidad | Horas dedicadas | Características
---- | :---: | --- | ---
-Servidor AWS | 2 | 100 | Procesador Core i7 de 8 núcleos<br>16GB de memoria RAM<br>256GB de almacenamiento en disco<br>Sistema operativo Linux Ubuntu 20.04 LTS<br>Software: Node 12.22.1, Cypress, Ghost 3.41.1
-computadores de escritorio | 3 | 24/7 | Procesador Core i7<br>32GB de memoria RAM<br>256GB de almacenamiento en disco<br>Sistema operativo Windows<br>Software: Node 12.22.1, Cypress, Ghost 3.41.1
+    Tipo de recurso | Cantidad | Horas dedicadas | Características
+    --- | :---: | --- | ---
+    Servidor AWS | 2 | 100 | Procesador Core i7 de 8 núcleos<br>16GB de memoria RAM<br>256GB de almacenamiento en disco<br>Sistema operativo Linux Ubuntu 20.04 LTS<br>Software: Node 12.22.1, Cypress, Ghost 3.41.1
+    computadores de escritorio | 3 | 24/7 | Procesador Core i7<br>32GB de memoria RAM<br>256GB de almacenamiento en disco<br>Sistema operativo Windows<br>Software: Node 12.22.1, Cypress, Ghost 3.41.1
 
-    3. Recursos Económicos para la contratación de servicios/personal: 
+3. Recursos Económicos para la contratación de servicios/personal: 
 
-RECURSO / PERSONAL | CANTIDAD | VR. HORA | HORAS DEDICADAS | VR. TOTAL
---- | :---: | :---: | :---: | :---:
-Ingeniero automatizador junior | 3 | 25 USD | 50 | 3750 USD
-Servicio AWS | 2 | 0,3 USD | 100 | 60 USD 
+    RECURSO / PERSONAL | CANTIDAD | VR. HORA | HORAS DEDICADAS | VR. TOTAL
+    --- | :---: | :---: | :---: | :---:
+    Ingeniero automatizador junior | 3 | 25 USD | 50 | 3750 USD
+    Servicio AWS | 2 | 0,3 USD | 100 | 60 USD 
 
 
 ## 4. TNT (Técnicas, Niveles y Tipos) de pruebas: 
