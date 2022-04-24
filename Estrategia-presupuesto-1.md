@@ -105,16 +105,16 @@ https://github.com/gromeron/MISW-4103-Ghost-Auto-Test/wiki/Modelo-GUI
     De acuerdo con los objetivos esta estrategia y con el enfoque que se le quiere dar, las técnicas, 	niveles y tipos de pruebas a implementar serán los siguientes: 
 
     Técnica | Nivel | Tipo | Objetivo
-    --- | --- | --- | ---
-    Exploratorias | Sistema | Funcionales | 2.1.1 
-    Exploratorias | Sistema | Negativas | 2.1.2
-    Exploratorias | Sistema | Negativas | 2.1.3
-    API de automatización | Unidad | Caja blanca | 2.1.4 
-    Exploratorias | Sistema | Positivas | 2.1.5
-    | Exploratorias | Sistema | Funcionales | 2.1.6 
-    Exploratorias | Aceptación | No funcional | 2.1.7 
-    Exploración GUI | Sistema | Extremo a extremo | 2.1.8 
-    Monkey test | Sistema | Caja negra | 2.1.9
+    --- | --- | --- | :---:
+    Exploratorias | Sistema | Funcionales | 1 
+    Exploratorias | Sistema | Negativas | 2
+    Exploratorias | Sistema | Negativas | 3
+    API de automatización | Unidad | Caja blanca | 4 
+    Exploratorias | Sistema | Positivas | 5
+    | Exploratorias | Sistema | Funcionales | 6 
+    Exploratorias | Aceptación | No funcional | 7 
+    Exploración GUI | Sistema | Extremo a extremo | 8 
+    Monkey test | Sistema | Caja negra | 9
 
 
 5. Distribución de Esfuerzo 
