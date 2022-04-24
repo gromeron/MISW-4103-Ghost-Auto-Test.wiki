@@ -59,72 +59,72 @@ https://github.com/gromeron/MISW-4103-Ghost-Auto-Test/wiki/Modelo-GUI
     9. Encontrar la mayor cantidad posible de bugs 
 
 
-## 2. Duración de la iteración de pruebas: 
+2. Duración de la iteración de pruebas: 
 
-La presente estrategia de pruebas se realizará en 3 iteraciones con una duración total de 5 semanas, en las cuales se distribuirá el trabajo de la siguiente manera: 
+    La presente estrategia de pruebas se realizará en 3 iteraciones con una duración total de 5 semanas, en las cuales se distribuirá el trabajo de la siguiente manera: 
 
-**Primera Iteración:**
+    **Primera Iteración:**
 
-Tendrá una duración de 1 semana y se realizarán pruebas exploratorias manuales, en las cuales se documentará el funcionamiento de cada una de las funcionalidades listadas en el presente documento y los escenarios bajo los cuales se presenten fallas. 
+    Tendrá una duración de 1 semana y se realizarán pruebas exploratorias manuales, en las cuales se documentará el funcionamiento de cada una de las funcionalidades listadas en el presente documento y los escenarios bajo los cuales se presenten fallas. 
 
-**Segunda Iteración:** 
+    **Segunda Iteración:** 
 
-Tendrá una duración de 2 semanas y contemplará la creación y ejecución de un repertorio de pruebas exploratorias automatizadas haciendo uso de herramientas como Cypress y Puppeteer en ambiente de desarrollo. Como resultado se espera obtener un consolidado de escenarios de prueba no considerados inicialmente y que generan errores. 
+    Tendrá una duración de 2 semanas y contemplará la creación y ejecución de un repertorio de pruebas exploratorias automatizadas haciendo uso de herramientas como Cypress y Puppeteer en ambiente de desarrollo. Como resultado se espera obtener un consolidado de escenarios de prueba no considerados inicialmente y que generan errores. 
 
-**Tercera Iteración:** 
+    **Tercera Iteración:** 
 
-Tendrá una duración de 2 semanas y contemplará la creación y ejecución de un repertorio de pruebas exploratorias automatizadas haciendo uso de herramientas como Cypress y Puppeteer, pero ahora en ambiente de operación real (producción) con condiciones fluctuantes de conexión a internet, velocidad, recursos de máquina y número de peticiones por segundo. Como resultado se espera obtener un consolidado de escenarios de prueba no considerados inicialmente y que generan errores, así como condiciones ambientales que favorecen la ocurrencia de fallas.  También se espera obtener unas métricas de desempeño del sistema en ambiente de producción. 
+    Tendrá una duración de 2 semanas y contemplará la creación y ejecución de un repertorio de pruebas exploratorias automatizadas haciendo uso de herramientas como Cypress y Puppeteer, pero ahora en ambiente de operación real (producción) con condiciones fluctuantes de conexión a internet, velocidad, recursos de máquina y número de peticiones por segundo. Como resultado se espera obtener un consolidado de escenarios de prueba no considerados inicialmente y que generan errores, así como condiciones ambientales que favorecen la ocurrencia de fallas.  También se espera obtener unas métricas de desempeño del sistema en ambiente de producción. 
 
-## 3. Presupuesto de pruebas: 
+3. Presupuesto de pruebas: 
 
-1. Recursos Humanos 
+    1. Recursos Humanos 
 
-    Para la ejecución de esta estrategia de pruebas se contará con la participación de 3 ingenieros de 	pruebas automatizadas junior con experiencia de un año, cada uno de quienes dedicará en total 50 	horas a esta tarea, distribuidas en 10 horas semanales para cada uno de ellos.  
+        Para la ejecución de esta estrategia de pruebas se contará con la participación de 3 ingenieros de 	pruebas automatizadas junior con experiencia de un año, cada uno de quienes dedicará en total 50 	horas a esta tarea, distribuidas en 10 horas semanales para cada uno de ellos.  
 
-2. Recursos Computacionales 
+    2. Recursos Computacionales 
 
-    Para la ejecución de esta estrategia se contará con los siguientes recursos computacionales: 
+        Para la ejecución de esta estrategia se contará con los siguientes recursos computacionales: 
 
-    Todas las máquinas contarán con el siguiente software: Node 12.22.1, Cypress, Ghost 3.41.1
+        Todas las máquinas contarán con el siguiente software: Node 12.22.1, Cypress, Ghost 3.41.1
 
-    Tipo de recurso | Cantidad | Horas dedicadas | Características
-    --- | :---: | --- | ---
-    Servidor AWS | 2 | 100 | Procesador Core i7 de 8 núcleos<br>16GB de memoria RAM<br>256GB de almacenamiento en disco<br>Sistema operativo Linux Ubuntu 20.04 LTS<br>Software: Node 12.22.1, Cypress, Ghost 3.41.1
-    computadores de escritorio | 3 | 24/7 | Procesador Core i7<br>32GB de memoria RAM<br>256GB de almacenamiento en disco<br>Sistema operativo Windows<br>Software: Node 12.22.1, Cypress, Ghost 3.41.1
+        Tipo de recurso | Cantidad | Horas dedicadas | Características
+        --- | :---: | --- | ---
+        Servidor AWS | 2 | 100 | Procesador Core i7 de 8 núcleos<br>16GB de memoria RAM<br>256GB de almacenamiento en disco<br>Sistema operativo Linux Ubuntu 20.04 LTS<br>Software: Node 12.22.1, Cypress, Ghost 3.41.1
+        computadores de escritorio | 3 | 24/7 | Procesador Core i7<br>32GB de memoria RAM<br>256GB de almacenamiento en disco<br>Sistema operativo Windows<br>Software: Node 12.22.1, Cypress, Ghost 3.41.1
 
-3. Recursos Económicos para la contratación de servicios/personal: 
+    3. Recursos Económicos para la contratación de servicios/personal: 
 
-    RECURSO / PERSONAL | CANTIDAD | VR. HORA | HORAS DEDICADAS | VR. TOTAL
-    --- | :---: | :---: | :---: | :---:
-    Ingeniero automatizador junior | 3 | 25 USD | 50 | 3750 USD
-    Servicio AWS | 2 | 0,3 USD | 100 | 60 USD 
-
-
-## 4. TNT (Técnicas, Niveles y Tipos) de pruebas: 
-
-De acuerdo con los objetivos esta estrategia y con el enfoque que se le quiere dar, las técnicas, 	niveles y tipos de pruebas a implementar serán los siguientes: 
-
-Técnica | Nivel | Tipo | Objetivo
---- | --- | --- | ---
-Exploratorias | Sistema | Funcionales | 2.1.1 
-Exploratorias | Sistema | Negativas | 2.1.2
-Exploratorias | Sistema | Negativas | 2.1.3
-API de automatización | Unidad | Caja blanca | 2.1.4 
-Exploratorias | Sistema | Positivas | 2.1.5
-| Exploratorias | Sistema | Funcionales | 2.1.6 
-Exploratorias | Aceptación | No funcional | 2.1.7 
-Exploración GUI | Sistema | Extremo a extremo | 2.1.8 
-Monkey test | Sistema | Caja negra | 2.1.9
+        RECURSO / PERSONAL | CANTIDAD | VR. HORA | HORAS DEDICADAS | VR. TOTAL
+        --- | :---: | :---: | :---: | :---:
+        Ingeniero automatizador junior | 3 | 25 USD | 50 | 3750 USD
+        Servicio AWS | 2 | 0,3 USD | 100 | 60 USD 
 
 
-## 5. Distribución de Esfuerzo 
+4. TNT (Técnicas, Niveles y Tipos) de pruebas: 
 
-La distribución de esfuerzo a utilizar es la siguiente: 
+    De acuerdo con los objetivos esta estrategia y con el enfoque que se le quiere dar, las técnicas, 	niveles y tipos de pruebas a implementar serán los siguientes: 
 
-Prueba | Recurso | Duración [horas] 
---- | --- | ---
-API de automatización | Ingenieros automatizadores | 4
-Exploratorias manuales | Ingenieros automatizadores | 4
-Exploratorias automaticas | Servicio AWS | 150
-Monkey test | Servicio AWS | 70
-Exploración GUI | Servicio AWS | 30
+    Técnica | Nivel | Tipo | Objetivo
+    --- | --- | --- | ---
+    Exploratorias | Sistema | Funcionales | 2.1.1 
+    Exploratorias | Sistema | Negativas | 2.1.2
+    Exploratorias | Sistema | Negativas | 2.1.3
+    API de automatización | Unidad | Caja blanca | 2.1.4 
+    Exploratorias | Sistema | Positivas | 2.1.5
+    | Exploratorias | Sistema | Funcionales | 2.1.6 
+    Exploratorias | Aceptación | No funcional | 2.1.7 
+    Exploración GUI | Sistema | Extremo a extremo | 2.1.8 
+    Monkey test | Sistema | Caja negra | 2.1.9
+
+
+5. Distribución de Esfuerzo 
+
+    La distribución de esfuerzo a utilizar es la siguiente: 
+
+    Prueba | Recurso | Duración [horas] 
+    --- | --- | ---
+    API de automatización | Ingenieros automatizadores | 4
+    Exploratorias manuales | Ingenieros automatizadores | 4
+    Exploratorias automaticas | Servicio AWS | 150
+    Monkey test | Servicio AWS | 70
+    Exploración GUI | Servicio AWS | 30
