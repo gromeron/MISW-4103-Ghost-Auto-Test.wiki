@@ -13,3 +13,14 @@
 
 * [Formulario de encuesta](Formulario-de-encuesta)
 * [Resultados de la encuesta](Resultados-encuesta)
+
+---
+
+### Entrega semana 3
+
+* Estrategias
+    * [Presupuesto 1](Estrategia-presupuesto-1)
+    * [Presupuesto 2](Estrategia-presupuesto-2)
+* Modelos
+    * [Modelo de contexto](Modelo-de-contexto)
+    * [Modelo de arquitectura](Modelo-de-arquitectura)
