@@ -1,14 +1,8 @@
-# Estrategia de Pruebas 
-# Presupuesto 1 
-
 ## 1. Aplicación Bajo Pruebas 
-**1.1. Nombre Aplicación:** Ghost
-
-**1.2. Versión:** 3.41.1 
-
-**1.3. Descripción:** Ghost es un CMS o lo que se conoce como un manejador de contenido para crear sitios web, específicamente para Blogs de contenido, construido principalmente en NodeJs.
-
-1.4. **Funcionalidades Core:**
+1. **Nombre Aplicación:** Ghost
+2. **Versión:** 3.41.1 
+3. **Descripción:** Ghost es un CMS o lo que se conoce como un manejador de contenido para crear sitios web, específicamente para Blogs de contenido, construido principalmente en NodeJs.
+4. **Funcionalidades Core:**
 
 | Funcionalidad | Descripción |
 |---|---|
@@ -25,13 +19,12 @@
 | Crear item de menú | Agregar un item de menú nuevo
 | Borrar item de menú | Borrar un item del menú
 | Cambiar idioma de la aplicación | Modificar el idioma de la aplicación
- 
 
-**1.5. Diagrama de Arquitectura:**
+5. **Diagrama de Arquitectura:**
 
 https://github.com/gromeron/MISW-4103-Ghost-Auto-Test/issues/29 
 
-**1.6. **Diagrama de Contexto:**
+6. **Diagrama de Contexto:**
 
 https://github.com/gromeron/MISW-4103-Ghost-Auto-Test/issues/28 
 
@@ -45,9 +38,9 @@ https://github.com/gromeron/MISW-4103-Ghost-Auto-Test/wiki/Modelo-GUI
 
 ## 2. Contexto de la estrategia de pruebas 
 
-### 2. Objetivos: 
+2. Objetivos: 
 
-2.1.1. Validar el correcto funcionamiento de la aplicación bajo diferentes condiciones, secuencias de 	pasos y entornos de ejecución. 
+    2.1. Validar el correcto funcionamiento de la aplicación bajo diferentes condiciones, secuencias de 	pasos y entornos de ejecución. 
 
 2.1.2  	Verificar la respuesta del sistema ante acciones no deseadas del usuario 
 
