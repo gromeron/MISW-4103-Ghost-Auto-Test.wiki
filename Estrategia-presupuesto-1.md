@@ -1,4 +1,4 @@
-## 1. Aplicación Bajo Pruebas 
+### 1. Aplicación Bajo Pruebas 
 1. **Nombre Aplicación:** Ghost
 2. **Versión:** 3.41.1 
 3. **Descripción:** Ghost es un CMS o lo que se conoce como un manejador de contenido para crear sitios web, específicamente para Blogs de contenido, construido principalmente en NodeJs.
@@ -36,7 +36,7 @@ https://github.com/gromeron/MISW-4103-Ghost-Auto-Test/wiki/Modelo-de-dominio
 
 https://github.com/gromeron/MISW-4103-Ghost-Auto-Test/wiki/Modelo-GUI 
 
-## 2. Contexto de la estrategia de pruebas 
+### 2. Contexto de la estrategia de pruebas 
 
 1. Objetivos: 
 
