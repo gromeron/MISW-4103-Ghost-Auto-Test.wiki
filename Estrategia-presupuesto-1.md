@@ -57,17 +57,17 @@ https://github.com/gromeron/MISW-4103-Ghost-Auto-Test/wiki/Modelo-GUI
 
     La presente estrategia de pruebas se realizará en 3 iteraciones con una duración total de 5 semanas, en las cuales se distribuirá el trabajo de la siguiente manera: 
 
-    **Primera Iteración:**
+    1. Primera Iteración:
 
-    Tendrá una duración de 1 semana y se realizarán pruebas exploratorias manuales, en las cuales se documentará el funcionamiento de cada una de las funcionalidades listadas en el presente documento y los escenarios bajo los cuales se presenten fallas. 
+        Tendrá una duración de 1 semana y se realizarán pruebas exploratorias manuales, en las cuales se documentará el funcionamiento de cada una de las funcionalidades listadas en el presente documento y los escenarios bajo los cuales se presenten fallas. 
 
-    **Segunda Iteración:** 
+    2. Segunda Iteración: 
 
-    Tendrá una duración de 2 semanas y contemplará la creación y ejecución de un repertorio de pruebas exploratorias automatizadas haciendo uso de herramientas como Cypress y Puppeteer en ambiente de desarrollo. Como resultado se espera obtener un consolidado de escenarios de prueba no considerados inicialmente y que generan errores. 
+        Tendrá una duración de 2 semanas y contemplará la creación y ejecución de un repertorio de pruebas exploratorias automatizadas haciendo uso de herramientas como Cypress y Puppeteer en ambiente de desarrollo. Como resultado se espera obtener un consolidado de escenarios de prueba no considerados inicialmente y que generan errores. 
 
-    **Tercera Iteración:** 
+    3. Tercera Iteración:
 
-    Tendrá una duración de 2 semanas y contemplará la creación y ejecución de un repertorio de pruebas exploratorias automatizadas haciendo uso de herramientas como Cypress y Puppeteer, pero ahora en ambiente de operación real (producción) con condiciones fluctuantes de conexión a internet, velocidad, recursos de máquina y número de peticiones por segundo. Como resultado se espera obtener un consolidado de escenarios de prueba no considerados inicialmente y que generan errores, así como condiciones ambientales que favorecen la ocurrencia de fallas.  También se espera obtener unas métricas de desempeño del sistema en ambiente de producción. 
+        Tendrá una duración de 2 semanas y contemplará la creación y ejecución de un repertorio de pruebas exploratorias automatizadas haciendo uso de herramientas como Cypress y Puppeteer, pero ahora en ambiente de operación real (producción) con condiciones fluctuantes de conexión a internet, velocidad, recursos de máquina y número de peticiones por segundo. Como resultado se espera obtener un consolidado de escenarios de prueba no considerados inicialmente y que generan errores, así como condiciones ambientales que favorecen la ocurrencia de fallas.  También se espera obtener unas métricas de desempeño del sistema en ambiente de producción. 
 
 3. Presupuesto de pruebas: 
 
