@@ -40,23 +40,17 @@ https://github.com/gromeron/MISW-4103-Ghost-Auto-Test/wiki/Modelo-GUI
 
 1. Objetivos: 
 
-    1. Validar el correcto funcionamiento de la aplicación bajo diferentes condiciones, secuencias de 	pasos y entornos de ejecución. 
-
-    2. Verificar la respuesta del sistema ante acciones no deseadas del usuario 
-
-    3. Verificar los mecanismos para prevenir errores 
-
-    4. Verificar el cubrimiento de pruebas de la aplicación 
-
-    5. Verificar el cumplimiento de las especificaciones del software 
-
-    6. Detectar fallas funcionales del sistema 
-
-    7. Detectar defectos de rendimiento del sistema 
-
-    8. Probar el funcionamiento en diferentes tipos de navegador 
-
-    9. Encontrar la mayor cantidad posible de bugs 
+    Objetivo | Descripción
+    :---: | ---
+    1 | Validar el correcto funcionamiento de la aplicación bajo diferentes condiciones, secuencias de 	pasos y entornos de ejecución
+    2 | Verificar la respuesta del sistema ante acciones no deseadas del usuario 
+    3 | Verificar los mecanismos para prevenir errores 
+    4 | Verificar el cubrimiento de pruebas de la aplicación 
+    5 | Verificar el cumplimiento de las especificaciones del software 
+    6 | Detectar fallas funcionales del sistema 
+    7 | Detectar defectos de rendimiento del sistema 
+    8 | Probar el funcionamiento en diferentes tipos de navegador 
+    9 | Encontrar la mayor cantidad posible de bugs 
 
 
 2. Duración de la iteración de pruebas: 
