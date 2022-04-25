@@ -1,3 +1,8 @@
+# Estrategia de Pruebas 
+# Presupuesto 1 
+
+### [Enlace al video](https://uniandes-my.sharepoint.com/:v:/g/personal/g_romeron2_uniandes_edu_co/EbpYn6oyk_FBhEi1DNSIS10B3nQuFwvOx74MnLO4slA8BQ?e=EEQvbn)
+
 ### 1. Aplicación Bajo Pruebas 
 1. **Nombre Aplicación:** Ghost
 2. **Versión:** 3.41.1 
@@ -21,20 +26,25 @@
     | Cambiar idioma de la aplicación | Modificar el idioma de la aplicación
 
 5. **Diagrama de Arquitectura:**
-
-https://github.com/gromeron/MISW-4103-Ghost-Auto-Test/issues/29 
+    | ![Diagrama_de_despliegue](https://user-images.githubusercontent.com/98790008/164915587-de8df788-cebd-4c1e-8914-ef428a5f631d.png)|
+    | --- |
+    | *Figura 1. Modelo de arquitectura de despliegue basados en la documentación de Ghost* | 
 
 6. **Diagrama de Contexto:**
-
-https://github.com/gromeron/MISW-4103-Ghost-Auto-Test/issues/28 
+    | ![Diagrama_de_arquitectura](https://user-images.githubusercontent.com/98790008/164913152-61184d1a-16cb-4138-832c-503c96b6e6be.png) |
+    | --- |
+    | *Figura 2. Modelo de contexto extraido de la documentación de la arquitectura oficial de Ghost* | 
 
 7. **Modelo de Datos:**
 
-https://github.com/gromeron/MISW-4103-Ghost-Auto-Test/wiki/Modelo-de-dominio 
+    | ![Diagrama_ER_ghost](https://user-images.githubusercontent.com/98790008/161458895-909353fa-d110-4c86-9365-f62def798aac.png) |
+    | --- |
+    | *Figura 3. Modelo de datos de la capa de persistencia de la aplicación Ghost* |
+    
 
 8. **Modelo de GUI:**
 
-https://github.com/gromeron/MISW-4103-Ghost-Auto-Test/wiki/Modelo-GUI 
+    https://github.com/gromeron/MISW-4103-Ghost-Auto-Test/wiki/Modelo-GUI 
 
 ### 2. Contexto de la estrategia de pruebas 
 
@@ -73,7 +83,11 @@ https://github.com/gromeron/MISW-4103-Ghost-Auto-Test/wiki/Modelo-GUI
 
     1. Recursos Humanos 
 
-        Para la ejecución de esta estrategia de pruebas se contará con la participación de 3 ingenieros de 	pruebas automatizadas junior con experiencia de un año, cada uno de quienes dedicará en total 50 	horas a esta tarea, distribuidas en 10 horas semanales para cada uno de ellos.  
+        Para la ejecución de esta estrategia de pruebas se contará con la participación de 3 ingenieros de 	pruebas automatizadas junior con experiencia de un año, cada uno de quienes dedicará en total 50 horas a esta tarea, distribuidas en 10 horas semanales para cada uno de ellos.
+
+        Recurso | Cantidad | Experiencia [años] | Disponibilidad [horas]
+        --- | --- | --- | ---
+        Ingenieros de pruebas automatizadas junior | 3 | 1 | 50
 
     2. Recursos Computacionales 
 
@@ -117,8 +131,9 @@ https://github.com/gromeron/MISW-4103-Ghost-Auto-Test/wiki/Modelo-GUI
 
     Prueba | Recurso | Duración [horas] 
     --- | --- | ---
-    API de automatización | Ingenieros automatizadores | 4
-    Exploratorias manuales | Ingenieros automatizadores | 4
-    Exploratorias automaticas | Servicio AWS | 150
-    Monkey test | Servicio AWS | 70
-    Exploración GUI | Servicio AWS | 30
+    API de automatización | Ingenieros automatizadores | 10
+    Exploratorias manuales | Ingenieros automatizadores | 30
+    Exploratorias automatizadas | Ingenieros automatizadores | 110
+    Exploratorias automatizadas | Servicio AWS | 150
+    Monkey test | Servicio AWS | 30
+    Exploración GUI | Servicio AWS | 20
