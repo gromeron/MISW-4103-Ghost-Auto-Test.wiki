@@ -24,3 +24,14 @@
 * Modelos
     * [Modelo de contexto](Modelo-de-contexto)
     * [Modelo de arquitectura](Modelo-de-arquitectura)
+
+---
+
+### Entrega semana 4
+
+* Estrategias
+    * [Presupuesto 1](Estrategia-1-semana-4)
+    * [Presupuesto 2](Estrategia-2-semana-4)
+* Pruebas
+    * Monkeys - Cypress
+    * GUI Rippers - RIPuppet
