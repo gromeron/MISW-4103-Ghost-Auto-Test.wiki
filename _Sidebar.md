@@ -43,3 +43,4 @@
 * [Funcionalidades seleccionadas](Funcionalidades-a-probar)
     * [Inicio de sesión](FN01)
     * [Crear post](FN02)
+    * [Editar perfil](FN05)
