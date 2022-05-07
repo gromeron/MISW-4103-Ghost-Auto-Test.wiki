@@ -43,3 +43,8 @@
 * [Funcionalidades seleccionadas](Funcionalidades-a-probar)
     * [Inicio de sesión](FN01)
     * [Crear post](FN02)
+    * [Crear página](FN03)
+    * [Crear tag](FN04)
+    * [Editar perfil](FN05)
+
+* [Instalación herramientas](Instalacion)
