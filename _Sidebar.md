@@ -35,3 +35,11 @@
 * Pruebas
     * Monkeys - Cypress
     * GUI Rippers - RIPuppet
+
+---
+
+### Entrega semana 5
+
+* [Funcionalidades seleccionadas](Funcionalidades-a-probar)
+    * [Inicio de sesión](FN01)
+    * [Crear post](FN02)
