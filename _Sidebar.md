@@ -48,4 +48,4 @@
     * [Editar perfil](FN05)
 
 * [Instalación herramientas](Instalacion)
-* Comparación de herramientas
+* [Comparación de herramientas](Comparacion)
