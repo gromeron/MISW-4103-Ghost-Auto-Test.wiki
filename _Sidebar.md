@@ -49,3 +49,11 @@
 
 * [Instalación herramientas](Instalacion)
 * [Comparación de herramientas](Comparacion)
+
+### Entrega semana 6
+
+* [Listado de escenarios]()
+* Resultado de las pruebas
+    * [Kraken]()
+    * [Cypress]()
+* [Análisis de resultados]()
