@@ -52,6 +52,7 @@
 
 ### Entrega semana 6
 
+* [Impacto nueva versión en pruebas E2E](Impacto-nueva-versión)
 * [Listado de escenarios]()
 * Resultado de las pruebas
     * [Kraken]()
