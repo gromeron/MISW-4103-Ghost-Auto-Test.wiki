@@ -57,5 +57,5 @@
 * Resultado de las pruebas
     * [Kraken]()
     * [Cypress]()
-* [Análisis de resultados]()
+* [Análisis de Resultados](https://uniandes-my.sharepoint.com/:w:/g/personal/h_isaac_uniandes_edu_co/EQa9pgeRPflIqjECLRLv884BSyX5Q8zVIyPZN2SXVjSpHg?e=eBPWsD)
 * [Resumen Pros y Contras Cypress y Kraken](https://github.com/gromeron/MISW-4103-Ghost-Auto-Test/wiki/Resumen-Pros-y-Contras-Cypress-y-Kraken)
