@@ -58,3 +58,4 @@
     * [Kraken]()
     * [Cypress]()
 * [Análisis de resultados]()
+* [Resumen Pros y Contras Cypress y Kraken](https://github.com/gromeron/MISW-4103-Ghost-Auto-Test/wiki/Resumen-Pros-y-Contras-Cypress-y-Kraken)
