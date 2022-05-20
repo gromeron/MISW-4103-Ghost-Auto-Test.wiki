@@ -26,7 +26,7 @@
 24- Crear pagina sin opcion "feature this page", editar página y añadir opción "feature this page"
 25- Crear pagina, editar página y añadir Excerpt
 26- Crear página con fecha actual y después editar misma página con fecha publicación al mes siguiente
-27- Crear página con fecha actual y después editar misma página con fecha publicación al mes siguiente
+27- Crear página con fecha actual y después editar misma página con fecha publicación al año siguiente
 28- Crear página con datos de twitter.
 29- Crear página con datos de meta data.
 30- Crear página y borrar página recién creada.
