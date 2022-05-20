@@ -59,3 +59,8 @@
     * [Cypress]()
 * [Análisis de Resultados](https://uniandes-my.sharepoint.com/:w:/g/personal/h_isaac_uniandes_edu_co/EQa9pgeRPflIqjECLRLv884BSyX5Q8zVIyPZN2SXVjSpHg?e=eBPWsD)
 * [Resumen Pros y Contras Cypress y Kraken](https://github.com/gromeron/MISW-4103-Ghost-Auto-Test/wiki/Resumen-Pros-y-Contras-Cypress-y-Kraken)
+
+### Entrega semana 7
+
+* [Listado de 120 escenarios](semana-7-listado-escenarios)
+* [Reporte de Incidencias](semana-7-reporte-incidencias)
