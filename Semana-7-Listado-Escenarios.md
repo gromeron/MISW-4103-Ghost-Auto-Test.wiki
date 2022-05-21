@@ -1,35 +1,36 @@
 ### Escenarios Hassler:
 ```
-1- Filtrar páginas por filtro de autores (escoger opción al azar, excluyendo la opción de todos)
-2- Filtrar páginas por filtro de tipo (escoger opción  al azar, excluyendo la opción de todos)
-3- Filtrar páginas por filtro de tags(escoger opción  al azar, excluyendo la opción de todos)
-4- Ordenar páginas (escoger opción al azar, excluyendo la opción inicial por defecto)
-5- Crear página: sin nombre y sin descripcion
-6- Crear página: con nombre y sin descripcion
-7- Crear página: sin nombre y con descripcion
-8- Crear página con nombre y con descripción
-9- Crear página con nombre y descripción; editar pagina recién creada sin nombre y sin descripción
-10- Crear página con nombre y descripción; editar pagina recién creada con nombre y sin descripción
-11- Crear página con nombre y descripción; editar pagina recién creada sin nombre y con descripción
-12- Crear página y dejar en estado draft
-13- Crear página y dejar en estado scheduled
-14- Crear página con opción (+) Html Code
-15- Crear página con opción (+) Email
-16- Crear página con opción (+) Youtube (pegar link)
-17- Crear página con fecha actual y después editar misma página con fecha publicación al dia siguiente
-18- Crear página con tags
-19- Crear página con page-URL
-20- Crear página con opcion "feature this page"
-21- Crear página con Excerpt
-22- Crear pagina, editar página y añadir tags
-23- Crear pagina, editar página y añadir page-URL
-24- Crear pagina sin opcion "feature this page", editar página y añadir opción "feature this page"
-25- Crear pagina, editar página y añadir Excerpt
-26- Crear página con fecha actual y después editar misma página con fecha publicación al mes siguiente
-27- Crear página con fecha actual y después editar misma página con fecha publicación al año siguiente
-28- Crear página con datos de twitter.
-29- Crear página con datos de meta data.
-30- Crear página y borrar página recién creada.
+
+1- Crear página: sin nombre y sin descripcion
+2- Crear página: con nombre y sin descripcion
+3- Crear página: sin nombre y con descripcion
+4- Crear página con nombre y con descripción
+5- Crear página con nombre y descripción; editar pagina recién creada sin nombre y sin descripción
+6- Crear página con nombre y descripción; editar pagina recién creada con nombre y sin descripción
+7- Crear página con nombre y descripción; editar pagina recién creada sin nombre y con descripción
+8- Crear página y dejar en estado draft
+9- Crear página y dejar en estado scheduled
+10- Crear página con opción (+) Html Code
+11- Crear página con opción (+) Email
+12- Crear página con opción (+) Youtube (pegar link)
+13- Crear página con fecha actual y después editar misma página con fecha publicación al dia siguiente
+14- Crear página con tags
+15- Crear página con page-URL
+16- Crear página con opcion "feature this page"
+17- Crear página con Excerpt
+18- Crear pagina, editar página y añadir tags
+19- Crear pagina, editar página y añadir page-URL
+20- Crear pagina sin opcion "feature this page", editar página y añadir opción "feature this page"
+21- Crear pagina, editar página y añadir Excerpt
+22- Crear página con fecha actual y después editar misma página con fecha publicación al mes siguiente
+23- Crear página con fecha actual y después editar misma página con fecha publicación al año siguiente
+24- Crear página con datos de twitter.
+25- Crear página con datos de meta data.
+26- Crear página y borrar página recién creada.
+27- Filtrar páginas por filtro de autores (escoger opción al azar, excluyendo la opción de todos)
+28- Filtrar páginas por filtro de tipo (escoger opción  al azar, excluyendo la opción de todos)
+29- Filtrar páginas por filtro de tags(escoger opción  al azar, excluyendo la opción de todos)
+30- Ordenar páginas (escoger opción al azar, excluyendo la opción inicial por defecto)
 ```
 ### Escenarios Gustavo:
 ```
