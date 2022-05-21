@@ -4,10 +4,10 @@
 1- Crear página con nombre y con descripción, verificar que página quedó en estado published.
 2- Crear página programada con nombre y con descripción , verificar que página quedó en estado scheduled.
 3- Crear página sin guardar con nombre y con descripción, verificar que página quedó en estado draft.
-4- Crear página programada con nombre y con descripción, verificar que página quedó en estado scheduled, editar página y publicar (live now), verificar que quedó en estado published.
-5- Crear página sin guardar con nombre y con descripción , verificar que página quedó en estado draft, editar página y publicar (live now), verificar que quedó en estado published.
-6- Crear página sin guardar con nombre y con descripción , verificar que página quedó en estado draft, editar página y publicar (scheduled), verificar que quedó en estado scheduled.
-7- Crear página con nombre y descripción, verificar que página quedó en estado published, editar página y publicar (scheduled), verificar que quedó en estado scheduled.
+4- Crear página programada con nombre y con descripción, verificar que página quedó en estado scheduled, editar página-descripción y publicar (live now), verificar que quedó en estado published.
+5- Crear página sin guardar con nombre y con descripción , verificar que página quedó en estado draft, editar página-descripción y publicar (live now), verificar que quedó en estado published.
+6- Crear página sin guardar con nombre y con descripción , verificar que página quedó en estado draft, editar página-nombre y publicar (scheduled), verificar que quedó en estado scheduled.
+7- Crear página con nombre y descripción, verificar que página quedó en estado published, editar página-nombre y publicar (scheduled), verificar que quedó en estado scheduled.
 8- Crear página con nombre, descripción y con opción (+) Html Code, verificar que página quedó en estado published.
 9- Crear página con nombre, descripción y con opción (+) Email, verificar que página quedó en estado published.
 10- Crear página con nombre, descripción y con opción (+) Youtube (pegar link), verificar que página quedó en estado published.
