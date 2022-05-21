@@ -1,36 +1,37 @@
 ### Escenarios Hassler:
 ```
 
-1- Crear página con nombre y con descripción - "live now"
-2- Crear página: con nombre y sin descripcion - "live now"
-3- Crear página: sin nombre y con descripcion - "live now"
-4- Crear página con nombre y sin descripción - "schedule"
-5- Crear página sin nombre y con descripción - "schedule"
-6- Crear página con nombre y descripción (live now); editar pagina recién creada sin nombre y sin descripción
-7- Crear página con nombre y descripción (live now); editar pagina recién creada con nombre y sin descripción
-8- Crear página con nombre y descripción (live now); editar pagina recién creada sin nombre y con descripción
-9- Crear página con nombre y descripción y dejar en estado draft
-10- Crear página con nombre, descripción y con opción (+) Html Code
-11- Crear página con nombre, descripción y con opción (+) Email
-12- Crear página con nombre, descripción y con opción (+) Youtube (pegar link)
-13- Crear página con nombre, descripción y con fecha actual y después editar misma página con fecha publicación al dia siguiente
-14- Crear página con nombre, descripción y con tags
-15- Crear página con nombre, descripción y con page-URL
-16- Crear página con nombre, descripción y con opcion "feature this page"
-17- Crear página con nombre, descripción y con Excerpt
-18- Crear pagina con nombre y descripción; editar página y añadir tags
-19- Crear pagina con nombre y descripción; editar página y añadir page-URL
-20- Crear pagina con nombre y descripción; sin opcion "feature this page", editar página y añadir opción "feature this page"
-21- Crear pagina con nombre y descripción; editar página y añadir Excerpt
-22- Crear página con nombre y descripción; con fecha actual y después editar misma página con fecha publicación al mes siguiente
-23- Crear página con nombre y descripción; con fecha actual y después editar misma página con fecha publicación al año siguiente
-24- Crear página con nombre y descripción; con datos de twitter.
-25- Crear página con nombre y descripción; con datos de meta data.
-26- Crear página con nombre y descripción; y borrar página recién creada.
-27- Crear página con nombre y descripción; filtrar páginas por filtro de autores (escoger opción al azar, excluyendo la opción de todos)
-28- Crear página con nombre y descripción; filtrar páginas por filtro de tipo (escoger opción  al azar, excluyendo la opción de todos)
-29- Crear página con nombre y descripción; Filtrar páginas por filtro de tags(escoger opción  al azar, excluyendo la opción de todos)
-30- Crear página con nombre y descripción; Ordenar páginas (escoger opción al azar, excluyendo la opción inicial por defecto)
+1- Crear página con nombre y con descripción, verificar que página quedó en estado published.
+2- Crear página programada con nombre y con descripción , verificar que página quedó en estado scheduled.
+3- Crear página sin guardar con nombre y con descripción, verificar que página quedó en estado draft.
+4- Crear página programada con nombre y con descripción, verificar que página quedó en estado scheduled, editar página y publicar (live now), verificar que quedó en estado published.
+5- Crear página sin guardar con nombre y con descripción , verificar que página quedó en estado draft, editar página y publicar (live now), verificar que quedó en estado published.
+6- Crear página sin guardar con nombre y con descripción , verificar que página quedó en estado draft, editar página y publicar (scheduled), verificar que quedó en estado scheduled.
+7- Crear página con nombre y descripción, verificar que página quedó en estado published, editar página y publicar (scheduled), verificar que quedó en estado scheduled.
+8- Crear página con nombre, descripción y con opción (+) Html Code, verificar que página quedó en estado published.
+9- Crear página con nombre, descripción y con opción (+) Email, verificar que página quedó en estado published.
+10- Crear página con nombre, descripción y con opción (+) Youtube (pegar link), verificar que página quedó en estado published.
+11- Crear página programa con nombre, descripción y con fecha actual, verificar que página quedó en estado scheduled y después editar misma página con fecha publicación al día siguiente, verificar que página quedó en estado scheduled.
+12- Crear página con nombre, descripción y con tags, verificar que página quedó en estado published.
+13- Crear página con nombre, descripción y con page-URL, verificar que página quedó en estado published.
+14- Crear página con nombre, descripción y con opcion "feature this page", verificar que página quedó en estado published.
+15- Crear página con nombre, descripción y con Excerpt, verificar que página quedó en estado published.
+16- Crear pagina con nombre y descripción, verificar que página quedó en estado published; editar página y añadir tags. verificar página en estado published.
+17- Crear pagina con nombre y descripción, verificar que página quedó en estado published; editar página y añadir page-URL,  verificar que página quedó en estado published.
+18- Crear pagina con nombre y descripción; sin opcion "feature this page", verificar que página quedó en estado published; editar página y añadir opción "feature this page".
+19- Crear pagina con nombre y descripción, verificar que página quedó en estado published; editar página y añadir Excerpt, verificar que página quedó en estado published.
+20- Crear página con nombre y descripción, verificar que página quedó en estado published; con fecha actual y después editar misma página con fecha publicación al mes siguiente
+21- Crear página con nombre y descripción, verificar que página quedó en estado published; con fecha actual y después editar misma página con fecha publicación al año siguiente
+22- Crear página con nombre y descripción con datos de twitter, verificar que página quedó en estado published.
+23- Crear página con nombre y descripción con datos de meta data, verificar que página quedó en estado published.
+24- Crear página con nombre y descripción, verificar que página quedó en estado published; y borrar página recién creada. verificar que no está la pagina en la lista.
+25- Crear página con nombre y descripción, verificar que página quedó en estado published; filtrar páginas por filtro de autores (escoger opción al azar, excluyendo la opción de todos)
+26- Crear página con nombre y descripción, verificar que página quedó en estado published; filtrar páginas por filtro de tipo (escoger opción  al azar, excluyendo la opción de todos)
+27- Crear página con nombre y descripción, verificar que página quedó en estado published; Filtrar páginas por filtro de tags(escoger opción  al azar, excluyendo la opción de todos)
+28- Crear página sin guardar con nombre y descripción, verificar que página quedó en estado draft; Filtrar páginas por filtro de pages(escoger opción draft pages y verificar que está en la lista)
+29- Crear página programada con nombre y descripción, verificar que página quedó en estado scheduled; Filtrar páginas por filtro de pages(escoger opción scheduled pages y verificar que está en la lista)
+30- Crear página con nombre y descripción, verificar que página quedó en estado published; Ordenar páginas (escoger opción al azar, excluyendo la opción inicial por defecto).
+
 ```
 ### Escenarios Gustavo:
 ```
