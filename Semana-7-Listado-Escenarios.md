@@ -11,7 +11,7 @@
 8- Crear página con nombre, descripción y con opción (+) Html Code, verificar que página quedó en estado published.
 9- Crear página con nombre, descripción y con opción (+) Email, verificar que página quedó en estado published.
 10- Crear página con nombre, descripción y con opción (+) Youtube (pegar link), verificar que página quedó en estado published.
-11- Crear página programa con nombre, descripción y con fecha actual, verificar que página quedó en estado scheduled y después editar misma página con fecha publicación al día siguiente, verificar que página quedó en estado scheduled.
+11- Crear página programada con nombre, descripción y con la fecha predeterminada, verificar que página quedó en estado scheduled y después editar misma página con fecha publicación x días después de la fecha original, verificar que página quedó en estado scheduled.
 12- Crear página con nombre, descripción y con tags, verificar que página quedó en estado published.
 13- Crear página con nombre, descripción y con page-URL, verificar que página quedó en estado published.
 14- Crear página con nombre, descripción y con opcion "feature this page", verificar que página quedó en estado published.
