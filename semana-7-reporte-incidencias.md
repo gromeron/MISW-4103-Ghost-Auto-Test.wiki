@@ -1,27 +1,12 @@
-INCIDENCIA 01: Creación de TAG con nombre existente.
+Durante la creación de posibles escenarios pudimos notar que estas incidencias nos afectaban de manera directa en el flujo normal de las pruebas.
 
-**Comportamiento esperado:**
-
-La interfaz de usuario no debe permitir la creación de tags repetidos.  En caso de que el usuario intente crear un tag con un nombre ya existente, se le debe pedir que ingrese un nombre diferente y no se debe guardar el tag hasta que se satisfaga este requisito. Esto con el fin de verificar y diferenciar mediante pruebas e2e que dos tags son diferentes.
-
-**Comportamiento actual:**
-
-La interfaz permite crear un número indefinido de tags con el mismo nombre, lo que puede causar error al momento de verificar y diferenciar tags creados.
-
-**Pasos para reproducir la falla:**
-
-- Ingresar a la url http://localhost:2368/ghost para ir al panel de administración
-- En el menú principal dar clic la opción "Tags"
-- Ir a "New Tag"
-- Ingresar en el campo "Name" un nombre de un tag ya existente
-- Dar clic en "Save"
-
-**Evidencias**
-
-Video:  [Video explicativo](https://drive.google.com/file/d/1lAMKBNTlQgUSEObR2t0HDtsetKepfgu2/view?usp=sharing)
-
-**Contexto**
-
-Versión de la ABP: 3.41.1
-Sistema operativo: Windows 11
-Navegador:  Mozilla Firefox
+* [IN-01 Realizar cambio de contraseña](IN01)
+* [IN-02 Crear páginas con el mismo título](IN02)
+* [IN-03 Recuperar contraseña de usuario suspendido](IN03)
+* [IN-04 Creación de TAG repetido](IN04)
+* [IN-05 Crear página usuario contrubuyente](IN05)
+* [IN-06 Editar información de un usuario staff](IN06)
+* [IN-07 Editar imágenes de usuario staff](IN07)
+* [IN-08 Invitar un nuevo usuario staff](IN08)
+* [IN-09 Crear item de menú repetido](IN09)
+* [IN-10 Borrar ítem de menú repetido](IN10)
