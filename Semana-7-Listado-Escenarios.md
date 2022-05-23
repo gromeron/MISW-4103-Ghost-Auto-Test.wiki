@@ -41,6 +41,7 @@
 
 ```
 ### Escenarios Gustavo:
+#### ESTRATEGIA DE GENERACIÓN DE DATOS #1 APLICADOS DEL 31 AL 36 Y 38
 ```
 31- Crear tag con nombre y después filtrar por tags públicos
 32- Crear tag con nombre y después filtrar por tags internos
