@@ -1,6 +1,6 @@
 ### Escenarios Hassler:
 ```
-### ESTRATEGIA DE GENERACIÓN DE DATOS #1
+### ESTRATEGIA DE GENERACIÓN DE DATOS #1: POOL DE DATOS A-PRIORI
 
 1- Crear página con nombre y con descripción, verificar que página quedó en estado published.
 2- Crear página programada con nombre y con descripción , verificar que página quedó en estado scheduled.
@@ -13,7 +13,7 @@
 9- Crear página con nombre, descripción y con opción (+) Email, verificar que página quedó en estado published.
 10- Crear página con nombre, descripción y con opción (+) Youtube (pegar link), verificar que página quedó en estado published.
 
-### ESTRATEGIA DE GENERACIÓN DE DATOS #2
+### ESTRATEGIA DE GENERACIÓN DE DATOS #2: POOL DE DATOS (PSEUDO) ALEATORIO DINÁMICO)
 
 11- Crear página programada con nombre, descripción y con la fecha predeterminada, verificar que página quedó en estado scheduled y después editar misma página con fecha publicación x días después de la fecha original, verificar que página quedó en estado scheduled.
 12- Crear página con nombre, descripción y con tags, verificar que página quedó en estado published.
@@ -21,7 +21,7 @@
 14- Crear página con nombre, descripción y con opcion "feature this page", verificar que página quedó en estado published.
 15- Crear página con nombre, descripción y con Excerpt, verificar que página quedó en estado published.
 
-### ESTRATEGIA DE GENERACIÓN DE DATOS #3
+### ESTRATEGIA DE GENERACIÓN DE DATOS #3: DATOS ALEATORIOS
 
 16- Crear pagina con nombre y descripción, verificar que página quedó en estado published; editar página y añadir tags. verificar página en estado published.
 17- Crear pagina con nombre y descripción, verificar que página quedó en estado published; editar página y añadir page-URL,  verificar que página quedó en estado published.
