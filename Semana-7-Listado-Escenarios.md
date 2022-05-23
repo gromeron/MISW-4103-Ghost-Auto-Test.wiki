@@ -75,36 +75,45 @@
 ```
 ### Escenarios Alba:
 ```
-61
-62
-63
-64
-65
-66
-67
-68
-69
-70
-71
-72
-73
-74
-75
-76
-77
-78
-79
-80
-81
-82
-83
-84
-85
-86
-87
-88
-89
-90
+# Estrategia generación de datos aleatorios:
+
+61	Usuario logueado - Crear post con título - Publicar - Verificar publicación
+62	Usuario logueado - Crear post con título y cuerpo - Retornar sin publicar - Verificar que el post este guardado y esté en estado draft
+63	Usuario logueado - Crear post con título y cuerpo - Retornar sin publicar - Verificar que el post este guardado y esté en estado draft - Volver a abrir - Publicar - Verificar que este en estado publicado
+64	Usuario logueado - Crear post con título y cuerpo - Publicar - Verificar que este en estado publicado - Abrir post recien creado - Borrar post - Verificar que el post haya sido borrado
+65	Usuario logueado - crear post con título y cuerpo - cambiar el cuerpo - verificar que la edición sea exitosa
+66	Usuario logueado - crear post con título y cuerpo - cambiar el título - verificar que la edición sea exitosa
+67	Crear un post en estado draft – ir a listado de posts en estado draft – elegir el post recientemente creado- programar la publicación para una fecha futura – Verificar que aparece en el listado de posts programados
+68	Crear nuevo post – escribir párrafo – el número de palabras de la descripción debe corresponder con el número de palabras escritas
+69	Crear post con url – ir a la lista de posts – verificar que al dar clic se dirige a la url especificada
+70	Ir al post creado con url – modificar url – verificar que el cambio se conserva
+71	Crear post – asociarle un tag  - publicar – verificar que el post contenga el tag
+72	Crear post con excerpt  - publicar – verificar que el post contenga el excerpt
+
+# Estrategia generación de datos a priori:
+
+73	Crear post con excerpt- Ir al post creado con excerpt – modificar el excerpt – verificar el cambio
+74	Crear post – agregarle inyección de código en el header  - publicar – verificar que el post contenga el header
+75	Crear post sin título - verificar que se guarda con título '(Untitled)'
+76	Crear post - publicarlo - verificar que está en lista de posts publicados -  despublicarlo - verificar que aparece en la lista de posts en estado Draft
+
+#Estrategia generación de datos aleatorios:
+
+77	Crear post  - programarlo con fecha inválida – verificar mensaje de error
+78	Crear post  - programarlo con hora inválida – verificar mensaje de error
+79	Crear post – asignarle url inválida – verificar que de nuevo tenga la url por defecto
+80	Crear post – programarlo – dar clic en set it live now – verificar que la fecha vuelve al valor original
+81	Crear post - programarlo con fecha en el pasado - verificar mensaje de error
+82	Crear post – destacarlo – publicarlo - verificar que aparece en la lista de posts destacados
+83	Crear post – agregarle inyección de código en el footer  - publicar – verificar que el post contenga el footer
+84	Crear post – agregarle inyección de código en el footer  - publicar – verificar que el post contenga el footer – editar el footer – actualizar - verificar el cambio
+85	Crear post – agregar meta data - publicar – verificar que el post contenga la meta data
+86	Crear post – agregar meta data - publicar – verificar que el post contenga la meta data – editar metadata – actualizar - verificar el cambio
+87	Crear post – agregar twitter data - publicar – verificar que el post contenga twitter data
+88	Crear post – agregar twitter data - publicar – verificar que el post contenga twitter data – editar twitter data – actualizar - verificar el cambio
+89	Crear post con titulo y con opción (+) Email, verificar que post quedó en estado published
+90	Crear página con nombre, descripción y con opción (+) Youtube (pegar link), verificar que página quedó en estado published.
+
 ```
 ### Escenarios Nicolas:
 ```
