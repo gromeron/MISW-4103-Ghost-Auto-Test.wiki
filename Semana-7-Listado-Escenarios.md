@@ -37,11 +37,11 @@
 ```
 31- Crear tag con nombre y después filtrar por tags públicos
 32- Crear tag con nombre y después filtrar por tags internos
-33- Crear tag solo con descripción y después filtrar por tags públicos
+33- Crear tag solo con descripción y verificar si produce error
 34- Buscar último tag creado mediante la opción de búsqueda global
 35- Crear tag: sin nombre y sin descripcion
 36- Crear tag: con nombre y sin descripcion
-37- Crear tag: sin nombre y con descripcion
+37- Crear tag: solo con slug
 38- Crear tag con nombre y con descripción
 39- Crear tag con nombre y descripción; editar tag recién creado sin nombre y sin descripción
 40- Crear tag con nombre y descripción; editar tag recién creado con nombre y sin descripción
@@ -60,10 +60,11 @@
 53- Crear tag con todos los datos principales y Tarjeta de Twitter con Título de twitter de mas de 70 caracteres
 54- Crear tag con todos los datos principales y Tarjeta de Twitter con Título de twitter de 70 caracteres
 55- Crear tag con todos los datos principales y Tarjeta de Twitter con Descripción de twitter de mas de 156 caracteres
-57- Crear tag con todos los datos principales y Tarjeta de Twitter con Descripción de Twitter de 156 caracteres
-58- Crear tag con todos los datos principales y Tarjeta de Facebook con Título de Facebook de mas de 70 caracteres
-59- Crear tag con todos los datos principales y Tarjeta de Facebook con Título de Facebook de 70 caracteres
-60- Crear tag con todos los datos principales y Tarjeta de Facebook con Descripción de Facebook de mas de 156 caracteres
+56- Crear tag con todos los datos principales y Tarjeta de Twitter con Descripción de Twitter de 156 caracteres
+57- Crear tag con todos los datos principales y Tarjeta de Facebook con Título de Facebook de mas de 70 caracteres
+58- Crear tag con todos los datos principales y Tarjeta de Facebook con Título de Facebook de 70 caracteres
+59- Crear tag con todos los datos principales y Tarjeta de Facebook con Descripción de Facebook de mas de 156 caracteres
+60- Crear tag con todos los datos principales y Tarjeta de Facebook con Descripción de Facebook con 156 caracteres
 ```
 ### Escenarios Alba:
 ```
