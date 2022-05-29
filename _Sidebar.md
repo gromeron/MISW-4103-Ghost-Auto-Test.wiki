@@ -67,6 +67,6 @@
 
 ### Entrega semana 8
 
-* [Estrategia de pruebas](Semana-8-estrategia-de-pruebas.md)
-* [Inventario de pruebas exploratorias](Inventario-de-pruebas.md)
+* [Estrategia de pruebas](Semana-8-estrategia-de-pruebas)
+* [Inventario de pruebas exploratorias](Inventario-de-pruebas)
 * [Reporte de Incidencias](https://github.com/gromeron/MISW-4103-Ghost-Auto-Test/wiki/Reporte-incidencias)
