@@ -64,3 +64,8 @@
 
 * [Listado de 120 escenarios](semana-7-listado-escenarios)
 * [Reporte de Incidencias](semana-7-reporte-incidencias)
+
+### Entrega semana 8
+
+* [Estrategia de pruebas](Semana-8-estrategia-de-pruebas.md)
+* [Inventario de pruebas exploratorias](Inventario-de-pruebas.md)
