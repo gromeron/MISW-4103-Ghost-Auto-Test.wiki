@@ -4,7 +4,7 @@
 
 ### [Enlace al video]()
 
-## Planteamiento final del proyecto
+## Planteamiento del proyecto
 
 Estimado equipo de pruebas… Estamos en la recta final de este proyecto, por lo tanto vamos a dedicarle los mejores recursos de pruebas a este proyecto. Nuestro CTO necesita la versión final de la estrategía de pruebas. Por lo tanto, usted junto con Sus compañeras y/o compañeros deben generar la versión final de dicha estrategía.
 
@@ -55,7 +55,7 @@ https://github.com/gromeron/MISW-4103-Ghost-Auto-Test/wiki/Modelo-GUI
 
 ## 2. Contexto de la estrategia de pruebas
 
-1. Objetivos:
+1. **Objetivos:**
 
    | Objetivo | Descripción                                                                                                                  |
    | :------: | ---------------------------------------------------------------------------------------------------------------------------- |
@@ -67,49 +67,54 @@ https://github.com/gromeron/MISW-4103-Ghost-Auto-Test/wiki/Modelo-GUI
    |    6     | Detectar fallas funcionales del sistema                                                                                      |
    |    7     | Detectar defectos de rendimiento del sistema                                                                                 |
 
-2. Duración de la iteración de pruebas:
+2. **Duración de la iteración de pruebas:**
 
-   La presente estrategia de pruebas se realizará en 3 iteraciones con una duración total de 4 semanas, en las cuales se distribuirá el trabajo de la siguiente manera:
+   La presente estrategia de pruebas se realizará en 4 iteraciones con una duración total de 8 semanas, en las cuales se distribuirá el trabajo de la siguiente manera:
 
    1. Primera Iteración:
 
-      Tendrá una duración de 1 semana y se realizarán pruebas de reconocimiento automatizadas por parte del ingeniero de pruebas interno (dado su conocimiento en la herramienta), en las cuales se documentará el funcionamiento de cada una de las funcionalidades listadas en el presente documento y los escenarios bajo los cuales se presenten fallas en los frameworks Cypress y Ripuppet. Para los ingenieros de contratación externa, se dará una capacitación integral de las funcionalidades del software, dirigida por el líder de pruebas junto con el arquitecto y desarrolladores principales.
+      Tendrá una duración de 2 semanas y se realizarán la familiarización con la aplicación a probar, así como el funcionamiento de las diferentes herramientas que van a ser utilizadas a lo largo de la estrategia.
+      
+      Se revisará la aplicación y mediante el uso de pruebas exploratorias, las cuales van a permitir una interacción de los testers con la aplicación.
 
    2. Segunda Iteración:
 
-      Tendrá una duración de 1 semana y contemplará la planeación y construcción de todas las pruebas automatizadas: pruebas exploratorias, pruebas tipo Monkey y pruebas de GUI. Lo anterior, haciendo uso de herramientas como Cypress y Puppeteer en todos los ambientes disponibles por la compañía desarrollo. Como resultado se espera obtener todos los escenarios de prueba listos para ejecutarse en el entorno virtual de AWS en la última iteración.
+      Tendrá una duración de 2 semanas y contemplará la planeación y construcción de los siguientes tipos de prueba: pruebas tipo Monkeys y pruebas de GUI tipo GUI Rippers. Lo anterior, haciendo uso de herramientas como Cypress y Ripuppet en todos los ambientes disponibles por la compañía desarrollo. Como resultado se espera documentar los resultados obtenidos durante la iteración.
 
    3. Tercera Iteración:
 
-      Tendrá una duración de 2 semanas y contemplará la ejecución controlada del repertorio de pruebas diseñado y construido en la semana anterior. Se espera como resultado tener un reporte final con métricas de cobertura de código, bugs encontrados de acuerdo con la criticidad, fallas de integración y un comparativo de atributos de calidad relevantes en cada ambiente de desarrollo (pruebas, certificación y producción).
+      Tendrá una duración de 2 semanas y contemplará la ejecución controlada del repertorio de pruebas diseñado y construido en la semana anterior. Se incluirán las pruebas de Regresión Visual o VRT, las cuales se harán utilizando la herramienta Cypress o Playwright asi como la herramienta Kraken recién desarrollada por el equipo de The SW Design Lab. Se espera como resultado tener un reporte final con métricas de cobertura de código, bugs encontrados de acuerdo con la criticidad, fallas de integración y un comparativo de atributos de calidad relevantes en cada ambiente de desarrollo (pruebas, certificación y producción).
+
+   4. Cuarta Iteración:
+
+      Tendrá una duración de 2 semanas y contempla la revisión de las pruebas ejecutadas así como un replanteo de las mismas y análisis de resultados e incidencias obtenidas a lo largo del desarrollo del proyecto.
 
 3. Presupuesto de pruebas:
 
    1. Recursos Humanos
 
-      Para la ejecución de esta estrategia de pruebas se contará con la participación de 3 ingenieros de pruebas automatizadas junior con experiencia de un año, cada uno de quienes dedicará en total 50 horas a esta tarea, distribuidas en 10 horas semanales para cada uno de ellos.
+      Para la ejecución de esta estrategia de pruebas se contará con la participación de 4 ingenieros de pruebas automatizadas senior con experiencia certificada en el manejo de la aplicación Ghost y , cada uno de estos testers dedicarán un total de 8 horas semanales a esta tarea, lo que suma un total de 64 horas por ingeniero y 256 horas en total dedicado al proyecto.
 
       | Recurso                               | Cantidad | Experiencia                                                               | Disponibilidad    |
       | ------------------------------------- | -------- | ------------------------------------------------------------------------- | ----------------- |
-      | Ingeniero de pruebas junior (interno) | 1        | Conocimiento de la aplicación y del negocio, manejo de pruebas manuales   | 30 horas          |
-      | Ingeniero de pruebas (externo)        | 2        | Experticia en automatización de pruebas                                   | 30 horas cada uno |
-      | Ingeniero senior líder (externo)      | 1        | Experticia en ejecución de planes de pruebas y liderazgo de equipos de QA | 20 horas          |
+      | Ingeniero de pruebas senior | 4        | Conocimiento de la aplicación y del negocio, manejo de pruebas manuales   | 8 horas/semana por persona          |
+      
 
    2. Recursos Computacionales
 
       | Recurso                      |          Cantidad           |
       | ---------------------------- | :-------------------------: |
-      | Dispositivos móviles iOS     |              3              |
-      | Dispositivos móviles android |              3              |
+      | Dispositivos móviles iOS     |              2              |
+      | Dispositivos móviles android |              2              |
       | Laptop                       |              4              |
-      | Máquinas virtuales           | 400 horas máquina/AWS cloud |
+      | Equipos para pruebas locales           | 120 horas máquina |
 
    3. Recursos Económicos para la contratación de servicios/personal:
 
       | RECURSO / PERSONAL             | CANTIDAD | VR. HORA | HORAS DEDICADAS | VR. TOTAL |
       | ------------------------------ | :------: | :------: | :-------------: | :-------: |
-      | Ingeniero automatizador junior |    3     |  25 USD  |       50        | 3750 USD  |
-      | Servicio AWS                   |    2     | 0,3 USD  |       100       |  60 USD   |
+      | Ingeniero automatizador senior |    4     |  25 USD  |       50        | 3750 USD  |
+      | Servicio de pruebas locales                   |    4     | 0,3 USD  |       100       |  60 USD   |
 
       | Recurso                                       |              Cantidad              |
       | --------------------------------------------- | :--------------------------------: |
