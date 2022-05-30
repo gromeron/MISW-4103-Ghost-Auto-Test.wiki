@@ -70,3 +70,4 @@
 * [Estrategia de pruebas](Semana-8-estrategia-de-pruebas)
 * [Inventario de pruebas exploratorias](Inventario-de-pruebas)
 * [Reporte de Incidencias](https://github.com/gromeron/MISW-4103-Ghost-Auto-Test/wiki/Reporte-incidencias)
+* [Retrospectiva](Semana-8-retrospectiva-daki)
