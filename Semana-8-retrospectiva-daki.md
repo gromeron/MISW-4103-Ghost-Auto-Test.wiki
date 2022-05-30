@@ -76,3 +76,24 @@ Trabajo en equipo | Permite al equipo llegar mas lejos y aprender mas | Realizar
 ---
 
 ## Reflexión Alba Cardona
+
+| ¿Qué debo dejar de hacer? (DROP)                                   | ¿Por qué quiero dejar de hacerlo?                                                      | ¿Qué acciones o compromisos me ayudarían a dejar de hacerlo?                                             |
+| ------------------------------------------------------------------ | -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
+| Tratar de resolver problemas sin ayuda de los compañeros de equipo | Porque la idea del equipo es ayudarnos mutuamente y se puede ahorrar tiempo y esfuerzo | Al encontrarme con alguna dificultad durante el desarrollo de las actividades, solicitar ayuda al equipo |
+
+
+| ¿Qué debo empezar hacer? (ADD)                                                             | ¿Por qué debo empezar hacer esto?      | ¿Qué acciones o compromisos me ayudarían a empezar a hacer esto?       |
+| ------------------------------------------------------------------------------------------ | -------------------------------------- | ---------------------------------------------------------------------- |
+| Revisar el material del curso antes de iniciar con las actividades de entrega de la semana | Para poder planificar mejor el trabajo | Programar los primeros días de la semana para la revisión del material |
+
+
+| ¿Qué debo seguir haciendo? (KEEP)                                       | ¿Por qué quiero seguir haciéndolo?                                                     | ¿Qué acciones o compromisos me ayudarían a seguir haciéndolo?                                                |
+| ----------------------------------------------------------------------- | -------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
+| Mantener una sana comunicación con el equipo y una actitud colaborativa | Es imprescindible para el funcionamiento del equipo de trabajo y lo hace más eficiente | Mantenimiento de los canales de comunicación usados hasta el momento (whatsapp, correo electrónico, celular) |
+| Planificación de las actividades semanales.                             | Porque nos ayuda a mantener un orden en el seguimiento y desarrollo del proyecto.      | El uso de reuniones en Zoom y la creación de tarjetas en Kanban.                                             |
+
+
+| ¿Qué debo hacer mejor? (IMPROVE)                                                                                              | ¿Por qué debo hacer más de esto?                                                       | ¿Qué acciones o compromisos me ayudarían a hacer más de esto?              |
+| ----------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
+| Mejorar la calidad de pruebas de los componentes.                                                                             | Para obtener unas métricas más informativas de la calidad de la aplicación             | Verificar que la prueba cumpla completamente con el objetivo               |
+| Incrementar la cantidad y cubrimiento de pruebas usando las diferentes técnicas, niveles y tipos aprendidos durante el curso. | Ya hemos visto la utilidad e importancia de todos los tipos de prueba durante el curso | Definir un criterio mínimo de aceptación para el porcentaje de cubrimiento |
