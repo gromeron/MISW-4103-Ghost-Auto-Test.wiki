@@ -8,8 +8,8 @@ Procastinar con otras actividades | Esto limita la cantidad de tiempo disponible
 
 ¿Qué debo empezar hacer? (ADD) | ¿Por qué debo empezar hacer esto? | ¿Qué acciones o compromisos me ayudarían a empezar a hacer esto?
 --- | --- | ---
-Mejorar los conocimientos en diferentes herramientas como Playwright y RiPuppet | Para tener un mejor desempeño en el desarrollo de las aplicaciones en este framework | Realizar los tutoriales y consultar la bibliografía sugerida
-Agregar pruebas a los componenetes de la apliación | Para mejorar mis habilidades en materia de pruebas | Probar cada componente de la aplicación
+Mejorar los conocimientos en diferentes herramientas como Playwright y RiPuppet | Para tener un mejor desempeño en el uso y manejo de las herramientas para pruebas | Realizar los tutoriales y consultar la bibliografía sugerida
+Mejorar los diferentes métodos para escribir las pruebas | Para mejorar mis habilidades en materia de pruebas | Empezar a prácticar la codificación de pruebas nuevas
 Estudiar el material de pruebas e2e | Para mejorar mis habilidades en pruebas e2e | Leer bibliografía de pruebas e2e
 
 
@@ -21,7 +21,7 @@ Mantener la IC por medio de GitHub Actions | Esto permite tener actualizado el r
 ¿Qué debo hacer mejor? (IMPROVE) | ¿Por qué debo hacer más de esto?  | ¿Qué acciones o compromisos me ayudarían a hacer más de esto?
 --- | --- | ---
 Realizar mejoras al proyecto | Esto permitirá consolidad los conceptos y habilidades adquiridas en esta asignatura | Buscar como mejorar las características del proyecto
-Realizar pruebas a los componentes del proyecto | Esto incrementará las habilidades en materia de pruebas y mejorará la calidad de la aplicación desarrollada | Realizar la prueba en los componentes de la aplicación
+Mejorar la manera de identificar los componentes y selectores de los componentes gráficos | Esto mejorará la ejecución y estabilidad de las pruebas | Estudiar y comprender mejor la documentación de cada herramienta de trabajo
 
 ---
 
