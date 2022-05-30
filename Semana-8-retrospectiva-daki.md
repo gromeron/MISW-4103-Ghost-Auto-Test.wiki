@@ -70,7 +70,7 @@ Comunicacion del equipo | Permite que funcione mejor el desarrollo del proyecto 
 
 ¿Qué debo hacer mejor? (IMPROVE) | ¿Por qué debo hacer más de esto?  | ¿Qué acciones o compromisos me ayudarían a hacer más de esto?
 --- | --- | ---
-Incrementar el conocimiento sobre Angular | Para mejorar la calidad del codigo y pruebas | Realizar tutoriales adicionales al material de clase
+Incrementar el conocimiento sobre Kraken | Para mejorar la calidad del codigo y desarrollo de las pruebas | Realizar tutoriales adicionales al material de clase
 Trabajo en equipo | Permite al equipo llegar mas lejos y aprender mas | Realizar actividades guiadas de revision de codigo y material 
 
 ---
