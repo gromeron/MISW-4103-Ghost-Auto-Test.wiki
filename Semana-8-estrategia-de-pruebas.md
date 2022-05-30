@@ -2,7 +2,7 @@
 
 ## Versión final - semana 8
 
-### [Enlace al video]()
+### [Enlace al video](https://uniandes-my.sharepoint.com/:v:/g/personal/g_romeron2_uniandes_edu_co/EUzx2OS5jENDiqMkliPVdi8B45ryRH9cGflG3pZIPJnrvA?e=6F8vm2)
 
 ## Planteamiento del proyecto
 
