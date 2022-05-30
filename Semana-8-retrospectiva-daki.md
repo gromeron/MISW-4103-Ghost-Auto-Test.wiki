@@ -35,17 +35,17 @@ No dejar las lecturas opcionales a última hora.    | Porque las lecturas opcion
 
 ¿Qué debo empezar hacer? (ADD) | ¿Por qué debo empezar hacer esto? | ¿Qué acciones o compromisos me ayudarían a empezar a hacer esto?
 --- | --- | ---
-Seguir mejorando los conocimientos técnicos y patrones de diseños aplicables en el framework Angular.    | Porque me permite mejorar la calidad de mi código.    | Realizar cursos en platzi o investigar en internet sobre los patrones de diseño.
-Aprender e implementar mucho más sobre accesibilidad web.    | Porque es un ítem importante en el desarrollo de páginas web para personas con discapacidades porque les impide tener una mejor experiencia de usuario.    | Investigar recursos técnicos o teóricos sobre accesibilidad web.
+Seguir mejorando los conocimientos técnicos y patrones de diseños aplicables en las herramientas utilizadas    | Porque me permite mejorar la calidad de mi código    | Revisar documentación o investigar en internet sobre el diseño de las pruebas
+
 
 ¿Qué debo seguir haciendo? (KEEP) | ¿Por qué quiero seguir haciéndolo? | ¿Qué acciones o compromisos me ayudarían a seguir haciéndolo?
 --- | --- | ---
-Realizar los tutoriales de desarrollo en Angular que se presentan en los recursos de cada semana .   | Porque me ayuda a entender mucho más sobre el framework de Angular.    | Planificar los tiempos de la semana de tal manera que incluya un tiempo para analizar y ejecutar los tutoriales de desarrollo sin prisa ni complicaciones.
+Realizar los tutoriales de desarrollo en Cypress que se presentan en los recursos del curso   | Porque me ayuda a entender mucho más sobre cypress    | Planificar los tiempos de la semana de tal manera que incluya un tiempo para analizar y ejecutar los tutoriales de desarrollo sin prisa ni complicaciones.
 Planificación de las actividades semanales.    |  Porque nos ayuda a mantener un orden en el seguimiento y desarrollo del proyecto.   | El uso de reuniones en Zoom y la creación de tarjetas en Kanban.
 
 ¿Qué debo hacer mejor? (IMPROVE) | ¿Por qué debo hacer más de esto?  | ¿Qué acciones o compromisos me ayudarían a hacer más de esto?
 --- | --- | ---
-Mejorar la calidad de código.    | Porque ayuda en la fluidez de la plataforma.    | Realizar refactoring al terminar una nueva funcionalidad desarrollada.
+Mejorar la calidad de código.    | Porque ayuda en la fluidez de la plataforma.    | Realizar refactoring al terminar una nueva prueba realizada
 Mejorar la calidad de pruebas de los componentes.    | Porque nos ayuda a mantener el correcto funcionamiento del proyecto a medida que se le incluyen nuevas funcionalidades.     | Github Actions nos ayuda a validar que las nuevas y viejas pruebas se estén ejecutando correctamente.
 
 ---
