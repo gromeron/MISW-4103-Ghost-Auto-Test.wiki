@@ -66,6 +66,7 @@ https://github.com/gromeron/MISW-4103-Ghost-Auto-Test/wiki/Modelo-GUI
    |    5     | Verificar el cumplimiento de las especificaciones del software                                                               |
    |    6     | Detectar fallas funcionales del sistema                                                                                      |
    |    7     | Detectar defectos de rendimiento del sistema                                                                                 |
+   |    8     | Detectar el mayor número de bugs presentes en la aplicación                                                                  |
 
 2. **Duración de la iteración de pruebas:**
 
@@ -74,7 +75,7 @@ https://github.com/gromeron/MISW-4103-Ghost-Auto-Test/wiki/Modelo-GUI
    1. Primera Iteración:
 
       Tendrá una duración de 2 semanas y se realizarán la familiarización con la aplicación a probar, así como el funcionamiento de las diferentes herramientas que van a ser utilizadas a lo largo de la estrategia.
-      
+
       Se revisará la aplicación y mediante el uso de pruebas exploratorias, las cuales van a permitir una interacción de los testers con la aplicación.
 
    2. Segunda Iteración:
@@ -83,71 +84,66 @@ https://github.com/gromeron/MISW-4103-Ghost-Auto-Test/wiki/Modelo-GUI
 
    3. Tercera Iteración:
 
-      Tendrá una duración de 2 semanas y contemplará la ejecución controlada del repertorio de pruebas diseñado y construido en la semana anterior. Se incluirán las pruebas de Regresión Visual o VRT, las cuales se harán utilizando la herramienta Cypress o Playwright asi como la herramienta Kraken recién desarrollada por el equipo de The SW Design Lab. Se espera como resultado tener un reporte final con métricas de cobertura de código, bugs encontrados de acuerdo con la criticidad, fallas de integración y un comparativo de atributos de calidad relevantes en cada ambiente de desarrollo (pruebas, certificación y producción).
+      Tendrá una duración de 2 semanas y contemplará la ejecución controlada del repertorio de pruebas diseñado y construido en la semana anterior. Se incluirán las pruebas de Regresión Visual o VRT, las cuales se harán utilizando la herramienta Cypress o Playwright asi como la herramienta Kraken recién desarrollada por el equipo de **The SW Design Lab**. Se espera como resultado tener un reporte final con métricas de cobertura de código, bugs encontrados de acuerdo con la criticidad, fallas de integración y un comparativo de atributos de calidad relevantes en cada ambiente de desarrollo (pruebas, certificación y producción).
 
    4. Cuarta Iteración:
 
       Tendrá una duración de 2 semanas y contempla la revisión de las pruebas ejecutadas así como un replanteo de las mismas y análisis de resultados e incidencias obtenidas a lo largo del desarrollo del proyecto.
 
-3. Presupuesto de pruebas:
+## 3. Presupuesto de pruebas:
 
-   1. Recursos Humanos
+1.  Recursos Humanos
 
-      Para la ejecución de esta estrategia de pruebas se contará con la participación de 4 ingenieros de pruebas automatizadas senior con experiencia certificada en el manejo de la aplicación Ghost y , cada uno de estos testers dedicarán un total de 8 horas semanales a esta tarea, lo que suma un total de 64 horas por ingeniero y 256 horas en total dedicado al proyecto.
+    Para la ejecución de esta estrategia de pruebas se contará con la participación de 4 ingenieros de pruebas automatizadas senior con experiencia certificada en el manejo de la aplicación Ghost y , cada uno de estos testers dedicarán un total de 8 horas semanales a esta tarea, lo que suma un total de 64 horas por ingeniero y 256 horas en total dedicado al proyecto.
 
-      | Recurso                               | Cantidad | Experiencia                                                               | Disponibilidad    |
-      | ------------------------------------- | -------- | ------------------------------------------------------------------------- | ----------------- |
-      | Ingeniero de pruebas senior | 4        | Conocimiento de la aplicación y del negocio, manejo de pruebas manuales   | 8 horas/semana por persona          |
-      
+    | Recurso                     | Cantidad | Experiencia                                                             | Disponibilidad             |
+    | --------------------------- | -------- | ----------------------------------------------------------------------- | -------------------------- |
+    | Ingeniero de pruebas senior | 4        | Conocimiento de la aplicación y del negocio, manejo de pruebas manuales | 8 horas/semana por persona |
 
-   2. Recursos Computacionales
+2.  Recursos Computacionales
 
-      | Recurso                      |          Cantidad           |
-      | ---------------------------- | :-------------------------: |
-      | Dispositivos móviles iOS     |              2              |
-      | Dispositivos móviles android |              2              |
-      | Laptop                       |              4              |
-      | Equipos para pruebas locales           | 120 horas máquina |
+    | Recurso                      |     Cantidad      |
+    | ---------------------------- | :---------------: |
+    | Dispositivos móviles iOS     |         2         |
+    | Dispositivos móviles android |         2         |
+    | Laptop                       |         4         |
+    | Equipos para pruebas locales | 120 horas máquina |
 
-   3. Recursos Económicos para la contratación de servicios/personal:
+3.  Recursos Económicos para la contratación de servicios/personal:
 
-      | RECURSO / PERSONAL             | CANTIDAD | VR. HORA | HORAS DEDICADAS | VR. TOTAL |
-      | ------------------------------ | :------: | :------: | :-------------: | :-------: |
-      | Ingeniero automatizador senior |    4     |  25 USD  |       50        | 3750 USD  |
-      | Servicio de pruebas locales                   |    4     | 0,3 USD  |       100       |  60 USD   |
+    | RECURSO / PERSONAL             | CANTIDAD | VR. HORA | HORAS DEDICADAS | VR. TOTAL |
+    | ------------------------------ | :------: | :------: | :-------------: | :-------: |
+    | Ingeniero automatizador senior |    4     |  25 USD  |       256       | 6400 USD  |
+    | Servicio de pruebas locales    |    4     | 0,3 USD  |       120       |  144 USD  |
 
-      | Recurso                                       |              Cantidad              |
-      | --------------------------------------------- | :--------------------------------: |
-      | Contratación externa de ingenieros de pruebas |  $300 usd ($5 usd / hora hombre)   |
-      | Contratación externa de ingeniero líder       | $200 usd ($6.66 usd / hora hombre) |
+## 4. TNT (Técnicas, Niveles y Tipos) de pruebas:
 
-4. TNT (Técnicas, Niveles y Tipos) de pruebas:
+De acuerdo con los objetivos esta estrategia y con el enfoque que se le quiere dar, las técnicas, niveles y tipos de pruebas a implementar serán los siguientes:
 
-   De acuerdo con los objetivos esta estrategia y con el enfoque que se le quiere dar, las técnicas, niveles y tipos de pruebas a implementar serán los siguientes:
-
-   | Técnica               | Nivel      | Tipo         | Objetivo |
-   | --------------------- | ---------- | ------------ | :------: |
-   | Reconocimiento        | Sistema    | Caja negra   |    1     |
-   | Exploratorias         | Sistema    | Negativas    |    2     |
-   | Exploratorias         | Sistema    | Negativas    |    3     |
-   | API de automatización | Unidad     | Caja blanca  |    4     |
-   | Exploratorias         | Sistema    | Positivas    |    5     |
-   | Exploratorias         | Sistema    | Funcionales  |    6     |
-   | Exploratorias         | Aceptación | No funcional |    7     |
+| Técnica               | Nivel       | Tipo         | Objetivo |
+| --------------------- | ----------- | ------------ | :------: |
+| Reconocimiento        | Sistema     | GUI Ripping  |    1     |
+| Exploratorias         | Sistema     | Negativas    |    2     |
+| Exploratorias         | Sistema     | Negativas    |    3     |
+| API de automatización | Unidad      | Caja blanca  |    4     |
+| Pruebas Manuales Alfa | Aceptación  | Positivas    |    5     |
+| Record and Replay     | Integración | Funcional    |    6     |
+| Exploratorias         | Aceptación  | No funcional |    7     |
+| Monkey testing        | Sistema     | Caja negra   |    8     |
 
 5. Distribución de Esfuerzo
 
    La distribución de esfuerzo a utilizar es la siguiente:
 
-   | Prueba                                | Recurso                          | Duración [horas] |
-   | ------------------------------------- | -------------------------------- | ---------------- |
-   | Desarrollo monkey test                | Ingenieros de pruebas (todos)    | 5                |
-   | Desarrollo ripper                     | Ingenieros de pruebas (todos)    | 10               |
-   | API de automatización                 | Ingenieros automatizadores       | 12               |
-   | Capacitación                          | Ingenieros de pruebas (externos) | 16               |
-   | Exploratorias manuales                | Ingenieros de pruebas (internos) | 8                |
-   | Exploratorias automatizadas           | Ingenieros de pruebas (todos)    | 24               |
-   | Ejecución odesarrollo exploración GUI | Ingenieros de pruebas (todos)    | 15               |
-   | Exploratorias automatizadas           | Servicio AWS                     | 300              |
-   | Monkey test                           | Servicio AWS                     | 70               |
-   | Exploración GUI                       | Servicio AWS                     | 30               |
+   | Prueba                                | Recurso                  | Duración [horas] |
+   | ------------------------------------- | ------------------------ | ---------------- |
+   | Desarrollo monkey test                | Ingenieros de pruebas    | 16               |
+   | Desarrollo ripper                     | Ingenieros de pruebas    | 64               |
+   | API de automatización                 | Ingenieros de pruebas    | 32               |
+   | Capacitación                          | Ingenieros de pruebas    | 22               |
+   | Exploratorias manuales                | Ingenieros de pruebas    | 32               |
+   | Exploratorias automatizadas           | Ingenieros de pruebas    | 64               |
+   | Ejecución odesarrollo exploración GUI | Ingenieros de pruebas    | 22               |
+   | Exploratorias automatizadas           | Equipos de entorno local | 120              |
+   | Monkey test                           | Equipos de entorno local | 70               |
+   | Exploración GUI                       | Equipos de entorno local | 30               |
