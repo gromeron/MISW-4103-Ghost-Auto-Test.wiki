@@ -4,6 +4,8 @@
 
 ### [Enlace al video](https://uniandes-my.sharepoint.com/:v:/g/personal/g_romeron2_uniandes_edu_co/EUzx2OS5jENDiqMkliPVdi8B45ryRH9cGflG3pZIPJnrvA?e=6F8vm2)
 
+### [Enlace al pdf](https://github.com/gromeron/MISW-4103-Ghost-Auto-Test/blob/master/8-semana/documento-entrega-8-1.pdf)
+
 ## Planteamiento del proyecto
 
 Estimado equipo de pruebas… Estamos en la recta final de este proyecto, por lo tanto vamos a dedicarle los mejores recursos de pruebas a este proyecto. Nuestro CTO necesita la versión final de la estrategía de pruebas. Por lo tanto, usted junto con Sus compañeras y/o compañeros deben generar la versión final de dicha estrategía.
@@ -120,20 +122,20 @@ https://github.com/gromeron/MISW-4103-Ghost-Auto-Test/wiki/Modelo-GUI
 
 De acuerdo con los objetivos esta estrategia y con el enfoque que se le quiere dar, las técnicas, niveles y tipos de pruebas a implementar serán los siguientes:
 
-| Técnica               | Nivel       | Tipo         | Objetivo |
-| --------------------- | ----------- | ------------ | :------: |
-| Reconocimiento        | Sistema     | GUI Ripping  |    1     |
-| Exploratorias         | Sistema     | Negativas    |    2     |
-| Exploratorias         | Sistema     | Negativas    |    3     |
-| API de automatización | Unidad      | Caja blanca  |    4     |
-| Pruebas Manuales Alfa | Aceptación  | Positivas    |    5     |
-| Record and Replay     | Integración | Funcional    |    6     |
-| Exploratorias         | Aceptación  | No funcional |    7     |
-| Monkey testing        | Sistema     | Caja negra   |    8     |
+   | Técnica               | Nivel       | Tipo         | Objetivo |
+   | --------------------- | ----------- | ------------ | :------: |
+   | Reconocimiento        | Sistema     | GUI Ripping  |    1     |
+   | Exploratorias         | Sistema     | Negativas    |    2     |
+   | Exploratorias         | Sistema     | Negativas    |    3     |
+   | API de automatización | Unidad      | Caja blanca  |    4     |
+   | Pruebas Manuales Alfa | Aceptación  | Positivas    |    5     |
+   | Record and Replay     | Integración | Funcional    |    6     |
+   | Exploratorias         | Aceptación  | No funcional |    7     |
+   | Monkey testing        | Sistema     | Caja negra   |    8     |
 
-5. Distribución de Esfuerzo
+## 5. Distribución de Esfuerzo
 
-   La distribución de esfuerzo a utilizar es la siguiente:
+La distribución de esfuerzo a utilizar es la siguiente:
 
    | Prueba                                | Recurso                  | Duración [horas] |
    | ------------------------------------- | ------------------------ | ---------------- |
